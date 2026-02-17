@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">ReadReturn</string>
+    <string name="prompt_title">少し寄り道しますか？</string>
+    <string name="prompt_subtitle">読書の流れを守りつつ、やさしく選べます。</string>
+    <string name="prompt_detour_2">2分だけ寄り道</string>
+    <string name="prompt_detour_5">5分だけ寄り道</string>
+    <string name="prompt_detour_10">10分だけ寄り道</string>
+    <string name="prompt_detour_10s">10秒だけ寄り道（デバッグ）</string>
+    <string name="prompt_back_to_reading">読書に戻る</string>
+    <string name="prompt_exit_reading_mode">読書モードを終了する</string>
+    <string name="prompt_not_blocked">このアプリは妨げではない</string>
+    <string name="settings_title">設定</string>
+    <string name="settings_blocked_apps">妨げアプリの選択</string>
+    <string name="settings_select_all_apps">全て選択</string>
+    <string name="settings_frequency">問いかけ頻度</string>
+    <string name="settings_accessibility_hint">読み取りにはアクセシビリティの許可が必要です。</string>
+    <string name="settings_open_accessibility">アクセシビリティ設定を開く</string>
+    <string name="settings_notification_permission">通知を許可する</string>
+    <string name="settings_notification_hint">寄り道終了の通知を受け取るため、通知の許可が必要です。</string>
+    <string name="accessibility_service_label">読書モード監視</string>
+    <string name="accessibility_service_summary">Kindleと妨げアプリを検知します</string>
+    <string name="accessibility_service_description">Kindle読書中の寄り道に気づくため、前面アプリを監視します。</string>
+    <string name="notification_channel_name">寄り道終了</string>
+    <string name="notification_channel_desc">寄り道タイマー終了の通知</string>
+    <string name="notification_title">寄り道の時間が終わりました</string>
+    <string name="notification_body">読書に戻りますか？</string>
+    <string name="notification_open_kindle">Kindleを開く</string>
+    <string name="notification_extend_2min">あと2分</string>
+    <string name="notification_debug_title">デバッグ通知</string>
+    <string name="notification_debug_body">10秒後のテスト通知です。</string>
+</resources>
